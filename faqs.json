@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "What is Node.js? (Updated)",
+    "answer": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allows you to run JavaScript on the server side and is widely used for building scalable network applications.",
+    "category": "JavaScript",
+    "createdAt": "2024-01-15T10:00:00Z",
+    "updatedAt": "2025-10-27T03:46:55.413Z"
+  },
+  {
+    "id": 2,
+    "question": "How do I install Express?",
+    "answer": "You can install Express using npm: npm install express",
+    "category": "Installation",
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": 3,
+    "question": "What is REST API?",
+    "answer": "REST (Representational State Transfer) is an architectural style for designing networked applications. REST APIs use HTTP methods to perform CRUD operations.",
+    "category": "API",
+    "createdAt": "2024-01-15T11:00:00Z",
+    "updatedAt": "2024-01-15T11:00:00Z"
+  },
+  {
+    "id": 4,
+    "question": "How do I handle errors in Express?",
+    "answer": "Express provides error handling middleware that you can use to catch and handle errors. You can also use try-catch blocks in async functions.",
+    "category": "Error Handling",
+    "createdAt": "2024-01-15T11:30:00Z",
+    "updatedAt": "2024-01-15T11:30:00Z"
+  },
+  {
+    "id": 6,
+    "question": "What is MongoDB?",
+    "answer": "MongoDB is a NoSQL database that stores data in flexible, JSON-like documents.",
+    "category": "Database",
+    "createdAt": "2025-10-27T03:38:30.936Z",
+    "updatedAt": "2025-10-27T03:38:30.936Z"
+  }
+]
